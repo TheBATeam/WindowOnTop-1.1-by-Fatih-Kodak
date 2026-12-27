@@ -2,7 +2,7 @@
 cls
 Setlocal EnableDelayedExpansion
 
-Title WindowOnTop - Demo - www.thebateam.org
+Title WindowOnTop - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Echo.
